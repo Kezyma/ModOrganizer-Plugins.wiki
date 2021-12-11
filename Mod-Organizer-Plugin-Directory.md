@@ -20,3 +20,26 @@ The following is an example plugin entry in the directory
     "Data": [ "data/rootbuilder" ]
 },
 ```
+
+## Fields
+
+### Id
+This is the unique id for your plugin, once it has been set, it must not be changed in the future. Ideally it should be an all lowercase string containing letters and no whitespace.
+
+### Name
+The display name of the plugin.
+
+### Description
+A short description of what the plugin does, this needs to fit inside two lines in Plugin Finder, so take a look at how long current descriptions are before writing one.
+
+### Author
+The name of the plugin author.
+
+### Nexus
+A link to the Nexus page for the plugin, or an empty string if there is no page.
+
+### Github
+A link to the Github page for the plugin, or an empty string if there is no page.
+
+### Download
+Must be a direct download link to a zip file containing the plugin. 
