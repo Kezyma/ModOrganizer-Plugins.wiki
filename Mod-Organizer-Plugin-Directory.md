@@ -42,7 +42,9 @@ A link to the Nexus page for the plugin, or an empty string if there is no page.
 A link to the Github page for the plugin, or an empty string if there is no page.
 
 ### Download
-Must be a direct download link to a zip file containing the plugin. 
+Must be a direct download link to a zip file containing the plugin.
+
+Ideally, this url should not need to change when your plugin is updated. The easiest way to do this is to create a new release on Github and point to the download zip for the release, then, when your plugin is updated, you replace that zip with the updated one using the same name, ensuring that the download link stays consistent.
 
 ### Path
 An array of files or folders inside the download zip, pointing to the plugin file or folder. Any files or folders listed here will be installed to the ModOrganizer\plugins folder.
