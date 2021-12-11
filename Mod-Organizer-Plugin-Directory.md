@@ -1,1 +1,2 @@
-Welcome to the ModOrganizer-Plugins wiki!
+# Adding Plugins to Plugin Finder
+
