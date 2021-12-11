@@ -43,3 +43,10 @@ A link to the Github page for the plugin, or an empty string if there is no page
 
 ### Download
 Must be a direct download link to a zip file containing the plugin. 
+
+### Path
+An array of files or folders inside the download zip, pointing to the plugin file or folder. Any files or folders listed here will be installed to the ModOrganizer\plugins folder.
+
+### Data
+An array of files or folders that the plugin may create to store data in. Leave empty if there are none. Any files or folders specified here will be deleted when the plugin is uninstalled.
+Paths should be relative to the ModOrganizer\plugins folder.
